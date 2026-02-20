@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ivan\\Desktop\\pr12_4_Yanitzki\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA3E7D9B-1A10-4A54-8126-E74D07AF0275}|pr12_4_Yanitzki\\pr12_4_Yanitzki.csproj|c:\\users\\ivan\\desktop\\pr12_4_yanitzki\\pr12_4_yanitzki\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA3E7D9B-1A10-4A54-8126-E74D07AF0275}|pr12_4_Yanitzki\\pr12_4_Yanitzki.csproj|solutionrelative:pr12_4_yanitzki\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA3E7D9B-1A10-4A54-8126-E74D07AF0275}|pr12_4_Yanitzki\\pr12_4_Yanitzki.csproj|C:\\Users\\Ivan\\Desktop\\pr12_4_Yanitzki\\pr12_4_yanitzki\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BA3E7D9B-1A10-4A54-8126-E74D07AF0275}|pr12_4_Yanitzki\\pr12_4_Yanitzki.csproj|solutionrelative:pr12_4_yanitzki\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA3E7D9B-1A10-4A54-8126-E74D07AF0275}|pr12_4_Yanitzki\\pr12_4_Yanitzki.csproj|c:\\users\\ivan\\desktop\\pr12_4_yanitzki\\pr12_4_yanitzki\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA3E7D9B-1A10-4A54-8126-E74D07AF0275}|pr12_4_Yanitzki\\pr12_4_Yanitzki.csproj|solutionrelative:pr12_4_yanitzki\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Ivan\\Desktop\\pr12_4_Yanitzki\\pr12_4_Yanitzki\\Form1.cs",
+              "RelativeDocumentMoniker": "pr12_4_Yanitzki\\Form1.cs",
+              "ToolTip": "C:\\Users\\Ivan\\Desktop\\pr12_4_Yanitzki\\pr12_4_Yanitzki\\Form1.cs",
+              "RelativeToolTip": "pr12_4_Yanitzki\\Form1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T13:52:53.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\Ivan\\Desktop\\pr12_4_Yanitzki\\pr12_4_Yanitzki\\Room.cs",
+              "RelativeDocumentMoniker": "pr12_4_Yanitzki\\Room.cs",
+              "ToolTip": "C:\\Users\\Ivan\\Desktop\\pr12_4_Yanitzki\\pr12_4_Yanitzki\\Room.cs",
+              "RelativeToolTip": "pr12_4_Yanitzki\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T13:03:07.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Ivan\\Desktop\\pr12_4_Yanitzki\\pr12_4_Yanitzki\\Form1.cs",
+              "RelativeDocumentMoniker": "pr12_4_Yanitzki\\Form1.cs",
+              "ToolTip": "C:\\Users\\Ivan\\Desktop\\pr12_4_Yanitzki\\pr12_4_Yanitzki\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "pr12_4_Yanitzki\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T12:54:55.799Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

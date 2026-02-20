@@ -1,0 +1,16 @@
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\bin\Debug\net8.0-windows\pr12_4_Yanitzki.exe
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\bin\Debug\net8.0-windows\pr12_4_Yanitzki.deps.json
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\bin\Debug\net8.0-windows\pr12_4_Yanitzki.runtimeconfig.json
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\bin\Debug\net8.0-windows\pr12_4_Yanitzki.dll
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\bin\Debug\net8.0-windows\pr12_4_Yanitzki.pdb
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\obj\Debug\net8.0-windows\pr12_4_Yanitzki.Form1.resources
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\obj\Debug\net8.0-windows\pr12_4_Yanitzki.csproj.GenerateResource.cache
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\obj\Debug\net8.0-windows\pr12_4_Yanitzki.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\obj\Debug\net8.0-windows\pr12_4_Yanitzki.AssemblyInfoInputs.cache
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\obj\Debug\net8.0-windows\pr12_4_Yanitzki.AssemblyInfo.cs
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\obj\Debug\net8.0-windows\pr12_4_Yanitzki.csproj.CoreCompileInputs.cache
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\obj\Debug\net8.0-windows\pr12_4_Yanitzki.dll
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\obj\Debug\net8.0-windows\refint\pr12_4_Yanitzki.dll
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\obj\Debug\net8.0-windows\pr12_4_Yanitzki.pdb
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\obj\Debug\net8.0-windows\pr12_4_Yanitzki.genruntimeconfig.cache
+C:\Users\Ivan\Desktop\pr12_4_Yanitzki\pr12_4_Yanitzki\obj\Debug\net8.0-windows\ref\pr12_4_Yanitzki.dll
